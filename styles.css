@@ -1,0 +1,53 @@
+*{margin:0;padding:0;box-sizing:border-box}
+sub{font-size:.6em;line-height:0;vertical-align:baseline;position:relative;top:.25em;margin-left:.04em}
+:root{--accent:#7ec8ff;--accent-dark:#5ab4f5;--off-white:#f5f5f5;--black:#1a1a1a;--gray:#2c2c2c;--muted:#e0e0e0;--font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+html{font-size:140%;background:rgba(126,200,255,.12)}
+body,button,input{font-family:var(--font)}
+body{background:var(--black);color:var(--off-white);line-height:1.7;min-height:100vh}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{max-width:900px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(180deg,rgba(126,200,255,.15),transparent);padding:20px;border-bottom:2px solid var(--accent)}
+.logo{display:inline-flex;align-items:center;gap:20px;font-size:2.2rem;font-weight:bold;color:var(--accent);text-shadow:0 0 20px rgba(126,200,255,.5)}
+.logo:hover{text-decoration:none}
+.logo sub{color:var(--off-white)}
+.hero{padding:60px 0 40px;text-align:center}
+.hero h1{font-size:3.2rem;line-height:1.15;font-weight:900;letter-spacing:-.01em}
+.hl{color:var(--accent);font-size:1.3em}
+.sub{font-size:2.4rem;font-weight:800;color:var(--accent);margin-top:16px;line-height:1.2}
+
+/* quotes: no boxes, centered, airy */
+.quotes{margin-top:48px}
+.quotes blockquote{margin:0 auto 48px;max-width:760px;text-align:center}
+.quotes blockquote p{font-size:1.8rem;line-height:1.7;font-weight:500;letter-spacing:.01em}
+.quotes blockquote footer{margin-top:14px;font-size:1.2rem;font-weight:400;color:var(--off-white);text-align:center}
+.quotes .src{text-align:center}
+.proof{text-align:center;margin-top:28px}
+.btn{display:inline-block;background:var(--accent);color:var(--black);font-weight:700;padding:12px 24px;border-radius:10px;transition:background .3s}
+.btn:hover{background:var(--accent-dark);text-decoration:none}
+
+section{margin-bottom:48px}
+h2{font-size:1.7rem;margin-bottom:16px}
+.card{background:var(--gray);border:2px solid #1f4a6b;border-radius:8px;padding:22px 26px;box-shadow:0 5px 20px rgba(0,0,0,.4);font-size:1.15rem}
+.card p+p{margin-top:12px}
+.src{font-size:1rem;color:var(--muted)}
+footer.site{text-align:center;color:var(--muted);font-size:1.05rem;padding:30px 20px;border-top:1px solid #444}
+@media(max-width:600px){html{font-size:115%}.hero h1{font-size:2.3rem}.sub{font-size:1.8rem}.quotes blockquote p{font-size:1.5rem}}
+
+/* nutrition facts label, rebuilt in HTML */
+.label{max-width:400px;margin:0 auto;background:#fff;color:#000;border:3px solid #000;padding:10px 14px 8px;font-family:"Helvetica Neue",Arial,sans-serif;line-height:1.25;font-size:.95rem;text-align:left}
+.label h3{font-size:2rem;line-height:1;font-weight:900;letter-spacing:-.01em}
+.label .per{font-size:.9rem;border-bottom:1px solid #000;padding:4px 0 6px}
+.label .hdr{display:flex;justify-content:space-between;font-size:.8rem;font-weight:700;border-bottom:1px solid #000;padding:3px 0}
+.label .row{display:flex;justify-content:space-between;border-bottom:1px solid #000;padding:3px 0}
+.label .row.ind{padding-left:16px}
+.label .row b{font-weight:800}
+.label .big{font-size:1.15rem;font-weight:800}
+.label .pasteur{text-align:center;font-size:.7rem;color:#888;letter-spacing:.05em;padding-top:4px}
+.fig-note{text-align:center;margin-top:12px}
+
+/* quote attribution links */
+.quotes blockquote footer a{color:var(--accent)}
+.src a{word-break:break-word}
+.card ul{margin:12px 0 0 1.2em}
+.card li+li{margin-top:8px}

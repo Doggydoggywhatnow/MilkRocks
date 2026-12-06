@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Milk Rocks logo">
+  <rect width="128" height="128" rx="28" fill="#1a1a1a"/>
+  <g stroke="#7ec8ff" stroke-width="6" stroke-linecap="round">
+    <path d="M64 12v14M64 102v14M12 64h14M102 64h14M27 27l10 10M91 91l10 10M101 27L91 37M37 91l-10 10"/>
+  </g>
+  <circle cx="64" cy="64" r="30" fill="#7ec8ff"/>
+  <text x="64" y="78" text-anchor="middle" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="42" font-weight="800" fill="#1a1a1a">M</text>
+</svg>
