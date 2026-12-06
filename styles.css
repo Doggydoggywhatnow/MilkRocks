@@ -60,3 +60,13 @@ footer.site{text-align:center;color:var(--muted);font-size:1.05rem;padding:30px 
 .label .row.prot{background:#cfe9ff;font-size:1.1rem;margin:0 -14px;padding:5px 14px}
 .em{color:var(--accent);font-size:1.15em}
 @media(max-width:600px){.stat{font-size:4.2rem}}
+
+/* farm to fridge steps */
+.steps{list-style:none;counter-reset:step;margin:0;padding:0}
+.steps li{counter-increment:step;position:relative;padding:0 0 22px 58px;margin:0}
+.steps li:last-child{padding-bottom:0}
+.steps li::before{content:counter(step);position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;background:var(--accent);color:var(--black);font-weight:800;font-size:1.2rem;display:flex;align-items:center;justify-content:center}
+.steps li::after{content:"";position:absolute;left:19px;top:44px;bottom:4px;width:2px;background:rgba(126,200,255,.35)}
+.steps li:last-child::after{display:none}
+.steps h3{font-size:1.3rem;color:var(--accent);line-height:40px;margin-bottom:4px}
+.steps p+p{margin-top:8px}

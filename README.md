@@ -47,3 +47,8 @@ works under `/MilkRocks/`.
 - [Children's Hospital of Philadelphia: What type of milk should my child drink?](https://www.chop.edu/pediatric-health-chat/what-type-of-milk-should-child-drink)
 - [Harvard T.H. Chan School of Public Health, The Nutrition Source: Milk](https://nutritionsource.hsph.harvard.edu/milk/)
 - [Wikipedia: Milk](https://en.wikipedia.org/wiki/Milk)
+- [Northwestern Medicine: What Are the Benefits and Risks of Milk?](https://www.nm.org/healthbeat/healthy-tips/nutrition/quick-dose-is-milk-good-for-you)
+- [Nutrients (2021): milk protein and lean mass in adults 60+](https://pmc.ncbi.nlm.nih.gov/articles/PMC8398205/)
+- [BMJ (2014): milk intake, mortality and fractures](https://pmc.ncbi.nlm.nih.gov/articles/PMC4212225/)
+- [Wikipedia: Dairy farming](https://en.wikipedia.org/wiki/Dairy_farming), [Pasteurization](https://en.wikipedia.org/wiki/Pasteurization), [Tank truck](https://en.wikipedia.org/wiki/Tank_truck)
+- [California Commercial Driver Handbook (DL 650, 2019–2021), Section 8: Tank Vehicles](https://www.dmv.ca.gov/web/eng_pdf/comlhdbk.pdf)
