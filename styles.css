@@ -51,3 +51,12 @@ footer.site{text-align:center;color:var(--muted);font-size:1.05rem;padding:30px 
 .src a{word-break:break-word}
 .card ul{margin:12px 0 0 1.2em}
 .card li+li{margin-top:8px}
+
+/* protein emphasis */
+.protein .card{text-align:center}
+.stat{font-size:5.5rem;font-weight:900;line-height:1;color:var(--accent);text-shadow:0 0 20px rgba(126,200,255,.5);margin-bottom:6px}
+.stat small{display:block;font-size:1.5rem;font-weight:700;color:var(--off-white);text-shadow:none;margin-top:6px}
+.protein .card p.src{margin-bottom:6px}
+.label .row.prot{background:#cfe9ff;font-size:1.1rem;margin:0 -14px;padding:5px 14px}
+.em{color:var(--accent);font-size:1.15em}
+@media(max-width:600px){.stat{font-size:4.2rem}}
